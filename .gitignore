@@ -1,7 +1,3 @@
 # Already in thy .gitignore — verify these exist:
-.env
-*.pyc
-__pycache__/
-db.sqlite3
-staticfiles/
+
 .venv/
